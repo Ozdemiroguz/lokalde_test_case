@@ -1,0 +1,11 @@
+<svg width="768" height="768" viewBox="0 0 768 768" xmlns="http://www.w3.org/2000/svg">
+  <g transform="translate(384,384) scale(0.62) translate(-384,-384)">
+    <!-- mavi konum pini (zemin yok) -->
+    <path d="M384 96c-110 0-199 89-199 199 0 142 199 333 199 333s199-191 199-333c0-110-89-199-199-199z" fill="#0F6FC4"/>
+    <!-- beyaz sağlık artısı -->
+    <g fill="#FFFFFF">
+      <rect x="350" y="210" width="68" height="170" rx="16"/>
+      <rect x="299" y="261" width="170" height="68" rx="16"/>
+    </g>
+  </g>
+</svg>

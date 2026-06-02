@@ -1,0 +1,93 @@
+name: medifinder
+description: "MediFinder — healthcare provider discovery (case study)."
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.12.0
+
+# Dependencies are intentionally limited: pure Dart / Flutter SDK first, then
+# small focused packages for concerns that are costly to rebuild safely.
+#   - flutter_bloc      : state management (Cubit + sealed states)
+#   - easy_localization : i18n (tr/en) — UI keys centralized in AppStrings
+#   - dio               : real API client; a mock interceptor fakes the backend
+#   - dio_cache_interceptor : HTTP-level response cache for GET requests
+# Everything else (Result/Failure, DI, navigation, theming tokens, shimmer) is
+# hand-written. Freezed/codegen is kept at the data boundary where API DTO value
+# equality/copy support removes real maintenance risk.
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+
+  cupertino_icons: ^1.0.8
+
+  flutter_bloc: ^9.1.1
+  easy_localization: ^3.0.8
+  freezed_annotation: ^3.1.0
+  # Runtime annotations for json_serializable codegen (data-layer DTOs).
+  json_annotation: ^4.12.0
+  dio: ^5.9.2
+  dio_cache_interceptor: ^4.0.6
+  # Disk-cached network images with built-in placeholder/error builders.
+  cached_network_image: ^3.4.1
+  # Persist the chosen theme mode across launches.
+  shared_preferences: ^2.5.5
+  # Launch phone / email / map intents from the detail contact rows.
+  url_launcher: ^6.3.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  flutter_lints: ^6.0.0
+
+  # Cubit/Bloc unit testing (bonus tests only).
+  bloc_test: ^10.0.0
+  build_runner: ^2.15.0
+  freezed: 3.2.5
+  # Generates fromJson/toJson for the data-layer DTOs.
+  json_serializable: ^6.14.0
+  # Launcher icon + splash generation (build-time only, not shipped in the APK).
+  flutter_launcher_icons: ^0.14.1
+  flutter_native_splash: ^2.4.1
+
+# --- App launcher icon (run: dart run flutter_launcher_icons) ---
+flutter_launcher_icons:
+  android: true
+  ios: true
+  image_path: "assets/branding/app_icon.png"
+  adaptive_icon_background: "#0F6FC4"
+  adaptive_icon_foreground: "assets/branding/app_icon_foreground.png"
+  remove_alpha_ios: true
+
+# --- Splash screen (run: dart run flutter_native_splash:create) ---
+# White background + the full-color rounded logo (App/Play store style), so the
+# brand mark reads cleanly instead of a white block on blue.
+flutter_native_splash:
+  color: "#FFFFFF"
+  color_dark: "#0F1115"
+  image: assets/branding/splash_logo.png
+  android_12:
+    color: "#FFFFFF"
+    color_dark: "#0F1115"
+    image: assets/branding/splash_logo.png
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/mock/
+    - assets/translations/
+
+  fonts:
+    - family: Inter
+      fonts:
+        - asset: assets/fonts/Inter-Regular.ttf
+        - asset: assets/fonts/Inter-Medium.ttf
+          weight: 500
+        - asset: assets/fonts/Inter-SemiBold.ttf
+          weight: 600
+        - asset: assets/fonts/Inter-Bold.ttf
+          weight: 700

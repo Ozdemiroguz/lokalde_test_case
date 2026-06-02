@@ -1,0 +1,19 @@
+# Everything that should NOT go to the repo lives in _local/
+# (case PDFs, the original zip, raw unsorted screenshots, etc.)
+_local/
+
+# --- OS / editor noise ---
+.DS_Store
+*.swp
+.idea/
+.vscode/
+
+# --- Flutter / Dart build output (inside medifinder/) ---
+medifinder/build/
+medifinder/.dart_tool/
+medifinder/.flutter-plugins
+medifinder/.flutter-plugins-dependencies
+medifinder/ios/Pods/
+medifinder/ios/.symlinks/
+medifinder/android/.gradle/
+medifinder/**/*.iml

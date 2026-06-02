@@ -1,0 +1,17 @@
+<svg width="1024" height="1024" viewBox="0 0 1024 1024" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1480D6"/>
+      <stop offset="1" stop-color="#0F6FC4"/>
+    </linearGradient>
+  </defs>
+  <rect width="1024" height="1024" rx="224" fill="url(#bg)"/>
+  <!-- konum pini -->
+  <path d="M512 196c-130 0-236 106-236 236 0 168 236 396 236 396s236-228 236-396c0-130-106-236-236-236z"
+        fill="#FFFFFF"/>
+  <!-- sağlık artısı (pin içinde) -->
+  <g fill="#0F6FC4">
+    <rect x="470" y="330" width="84" height="208" rx="20"/>
+    <rect x="408" y="392" width="208" height="84" rx="20"/>
+  </g>
+</svg>

@@ -1,0 +1,180 @@
+{
+  "app": {
+    "name": "MediFinder"
+  },
+  "nav": {
+    "home": "Ana Sayfa",
+    "settings": "Ayarlar"
+  },
+  "common": {
+    "retry": "Tekrar dene",
+    "apply": "Uygula",
+    "clear": "Temizle",
+    "cancel": "İptal",
+    "all": "Tümü",
+    "dash": "—",
+    "refresh": "Yenile"
+  },
+  "list": {
+    "title": "Sağlayıcılar",
+    "searchHint": "Sağlayıcı ara",
+    "filter": "Filtrele",
+    "resultsCount": {
+      "one": "{} sağlayıcı",
+      "other": "{} sağlayıcı"
+    },
+    "loadMoreError": "Daha fazla yüklenemedi",
+    "kindAll": "Tümü",
+    "kindDoctors": "Doktorlar",
+    "kindOrganizations": "Kurumlar",
+    "clearAll": "Tümünü temizle"
+  },
+  "filter": {
+    "title": "Filtrele",
+    "country": "Ülke",
+    "city": "Şehir",
+    "category": "Kategori",
+    "anyCountry": "Tüm ülkeler",
+    "anyCity": "Tüm şehirler",
+    "anyCategory": "Tüm kategoriler",
+    "activeCount": "{} aktif",
+    "type": "Tip",
+    "minRating": "Minimum puan",
+    "anyRating": "Hepsi",
+    "ratingPlus": "{}+",
+    "sort": "Sıralama",
+    "sortRelevance": "Önerilen",
+    "sortRating": "Puan",
+    "sortName": "İsim"
+  },
+  "detail": {
+    "title": "Sağlayıcı",
+    "contact": "İletişim",
+    "about": "Hakkında",
+    "phone": "Telefon",
+    "email": "E-posta",
+    "website": "Web sitesi",
+    "address": "Adres",
+    "noContact": "İletişim bilgisi yok",
+    "noBio": "Açıklama bulunmuyor",
+    "services": "Hizmetler",
+    "languages": "Diller",
+    "insurance": "Sigorta",
+    "workingHours": "Çalışma saatleri",
+    "cannotOpen": "Bu bağlantı açılamadı",
+    "rate": "Puan ver",
+    "rateTitle": "Bu sağlayıcıyı puanla",
+    "rateSubmit": "Puanı gönder",
+    "rateThanks": "Teşekkürler! Puanın kaydedildi.",
+    "favorite": "Favori",
+    "favoriteAdded": "Favorilere eklendi",
+    "favoriteRemoved": "Favorilerden çıkarıldı",
+    "book": "Randevu al",
+    "bookConfirmed": "Randevu talebin alındı.",
+    "experience": "Deneyim",
+    "experienceYears": {
+      "one": "{} yıl deneyim",
+      "other": "{} yıl deneyim"
+    },
+    "worksAt": "Çalıştığı kurum",
+    "departments": "Bölümler",
+    "doctors": "Doktor kadrosu",
+    "statExperience": "Deneyim",
+    "statSpecialty": "Branş",
+    "statRating": "Puan",
+    "statDoctors": "Doktor",
+    "statDepartments": "Bölüm",
+    "statYears": {
+      "one": "{} yıl",
+      "other": "{} yıl"
+    },
+    "pickDoctorTitle": "Randevu için doktor seç",
+    "bookWithConfirmed": "{} için randevu talebin alındı."
+  },
+  "settings": {
+    "title": "Ayarlar",
+    "profile": "Profil",
+    "profileName": "Misafir Kullanıcı",
+    "profileEmail": "misafir@medifinder.example",
+    "appearance": "Görünüm",
+    "theme": "Tema",
+    "themeSystem": "Sistem",
+    "themeLight": "Açık",
+    "themeDark": "Koyu",
+    "language": "Dil",
+    "languageTurkish": "Türkçe",
+    "languageEnglish": "English",
+    "developer": "Geliştirici",
+    "mockScenario": "Mock senaryosu",
+    "mockScenarioHint": "Her UI durumunu görmek için backend davranışını simüle et",
+    "note": "Merhaba! 👋 Backend yok, veriler mock. Buradan senaryoyu değiştirerek loading / boş / hata / offline durumlarını canlı görebilirsin. İncelediğin için teşekkürler!"
+  },
+  "scenario": {
+    "success": "Başarılı",
+    "empty": "Boş sonuç",
+    "slow": "Yavaş ağ",
+    "networkError": "Ağ hatası (çevrimdışı)",
+    "serverError": "Sunucu hatası (500)",
+    "timeout": "Zaman aşımı",
+    "flaky": "Kararsız (önce hata sonra başarı)"
+  },
+  "category": {
+    "cardiology": "Kardiyoloji",
+    "dermatology": "Dermatoloji",
+    "dentistry": "Diş Hekimliği",
+    "neurology": "Nöroloji",
+    "orthopedics": "Ortopedi",
+    "pediatrics": "Pediatri",
+    "ophthalmology": "Göz Hastalıkları",
+    "generalPractice": "Pratisyen Hekim"
+  },
+  "empty": {
+    "noResults": {
+      "title": "Sağlayıcı bulunamadı",
+      "message": "Aramanı veya filtrelerini değiştirmeyi dene."
+    },
+    "noData": {
+      "title": "Henüz bir şey yok",
+      "message": "Gösterilecek veri bulunmuyor."
+    }
+  },
+  "error": {
+    "network": {
+      "title": "Çevrimdışısın",
+      "message": "Bağlantını kontrol edip tekrar dene."
+    },
+    "server": {
+      "title": "Bir şeyler ters gitti",
+      "message": "Sunucularımızda bir sorun oluştu. Lütfen tekrar dene."
+    },
+    "timeout": {
+      "title": "Çok uzun sürdü",
+      "message": "İstek zaman aşımına uğradı. Lütfen tekrar dene."
+    },
+    "notFound": {
+      "title": "Bulunamadı",
+      "message": "Aradığın şeyi bulamadık."
+    },
+    "unknown": {
+      "title": "Beklenmeyen hata",
+      "message": "Beklenmeyen bir şey oldu. Lütfen tekrar dene."
+    }
+  },
+  "providerType": {
+    "doctor": "Doktor",
+    "clinic": "Klinik",
+    "hospital": "Hastane"
+  },
+  "card": {
+    "doctorCount": {
+      "zero": "Doktor yok",
+      "one": "{} doktor",
+      "other": "{} doktor"
+    },
+    "departmentCount": {
+      "zero": "Bölüm yok",
+      "one": "{} bölüm",
+      "other": "{} bölüm"
+    }
+  }
+}

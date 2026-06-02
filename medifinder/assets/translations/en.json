@@ -1,0 +1,180 @@
+{
+  "app": {
+    "name": "MediFinder"
+  },
+  "nav": {
+    "home": "Home",
+    "settings": "Settings"
+  },
+  "common": {
+    "retry": "Try again",
+    "apply": "Apply",
+    "clear": "Clear",
+    "cancel": "Cancel",
+    "all": "All",
+    "dash": "—",
+    "refresh": "Refresh"
+  },
+  "list": {
+    "title": "Providers",
+    "searchHint": "Search providers",
+    "filter": "Filter",
+    "resultsCount": {
+      "one": "{} provider",
+      "other": "{} providers"
+    },
+    "loadMoreError": "Couldn't load more",
+    "kindAll": "All",
+    "kindDoctors": "Doctors",
+    "kindOrganizations": "Organizations",
+    "clearAll": "Clear all"
+  },
+  "filter": {
+    "title": "Filter",
+    "country": "Country",
+    "city": "City",
+    "category": "Category",
+    "anyCountry": "Any country",
+    "anyCity": "Any city",
+    "anyCategory": "Any category",
+    "activeCount": "{} active",
+    "type": "Type",
+    "minRating": "Minimum rating",
+    "anyRating": "Any",
+    "ratingPlus": "{}+",
+    "sort": "Sort",
+    "sortRelevance": "Suggested",
+    "sortRating": "Rating",
+    "sortName": "Name"
+  },
+  "detail": {
+    "title": "Provider",
+    "contact": "Contact",
+    "about": "About",
+    "phone": "Phone",
+    "email": "Email",
+    "website": "Website",
+    "address": "Address",
+    "noContact": "No contact information",
+    "noBio": "No description available",
+    "services": "Services",
+    "languages": "Languages",
+    "insurance": "Insurance",
+    "workingHours": "Working hours",
+    "cannotOpen": "Couldn't open this link",
+    "rate": "Rate",
+    "rateTitle": "Rate this provider",
+    "rateSubmit": "Submit rating",
+    "rateThanks": "Thanks! Your rating was saved.",
+    "favorite": "Favorite",
+    "favoriteAdded": "Added to favorites",
+    "favoriteRemoved": "Removed from favorites",
+    "book": "Book appointment",
+    "bookConfirmed": "Your appointment request was received.",
+    "experience": "Experience",
+    "experienceYears": {
+      "one": "{} year of experience",
+      "other": "{} years of experience"
+    },
+    "worksAt": "Works at",
+    "departments": "Departments",
+    "doctors": "Medical staff",
+    "statExperience": "Experience",
+    "statSpecialty": "Specialty",
+    "statRating": "Rating",
+    "statDoctors": "Doctors",
+    "statDepartments": "Departments",
+    "statYears": {
+      "one": "{} yr",
+      "other": "{} yrs"
+    },
+    "pickDoctorTitle": "Pick a doctor to book",
+    "bookWithConfirmed": "Your appointment request with {} was received."
+  },
+  "settings": {
+    "title": "Settings",
+    "profile": "Profile",
+    "profileName": "Guest User",
+    "profileEmail": "guest@medifinder.example",
+    "appearance": "Appearance",
+    "theme": "Theme",
+    "themeSystem": "System",
+    "themeLight": "Light",
+    "themeDark": "Dark",
+    "language": "Language",
+    "languageTurkish": "Türkçe",
+    "languageEnglish": "English",
+    "developer": "Developer",
+    "mockScenario": "Mock scenario",
+    "mockScenarioHint": "Simulate backend behavior to preview each UI state",
+    "note": "Hi there! 👋 There's no backend — the data is mocked. Switch the scenario here to see loading / empty / error / offline states live. Thanks for taking a look!"
+  },
+  "scenario": {
+    "success": "Success",
+    "empty": "Empty result",
+    "slow": "Slow network",
+    "networkError": "Network error (offline)",
+    "serverError": "Server error (500)",
+    "timeout": "Timeout",
+    "flaky": "Flaky (fail then succeed)"
+  },
+  "category": {
+    "cardiology": "Cardiology",
+    "dermatology": "Dermatology",
+    "dentistry": "Dentistry",
+    "neurology": "Neurology",
+    "orthopedics": "Orthopedics",
+    "pediatrics": "Pediatrics",
+    "ophthalmology": "Ophthalmology",
+    "generalPractice": "General Practice"
+  },
+  "empty": {
+    "noResults": {
+      "title": "No providers found",
+      "message": "Try adjusting your search or filters."
+    },
+    "noData": {
+      "title": "Nothing here yet",
+      "message": "There is no data to show."
+    }
+  },
+  "error": {
+    "network": {
+      "title": "You're offline",
+      "message": "Check your connection and try again."
+    },
+    "server": {
+      "title": "Something went wrong",
+      "message": "Our servers had a problem. Please try again."
+    },
+    "timeout": {
+      "title": "Taking too long",
+      "message": "The request timed out. Please try again."
+    },
+    "notFound": {
+      "title": "Not found",
+      "message": "We couldn't find what you were looking for."
+    },
+    "unknown": {
+      "title": "Unexpected error",
+      "message": "Something unexpected happened. Please try again."
+    }
+  },
+  "providerType": {
+    "doctor": "Doctor",
+    "clinic": "Clinic",
+    "hospital": "Hospital"
+  },
+  "card": {
+    "doctorCount": {
+      "zero": "No doctors",
+      "one": "{} doctor",
+      "other": "{} doctors"
+    },
+    "departmentCount": {
+      "zero": "No departments",
+      "one": "{} department",
+      "other": "{} departments"
+    }
+  }
+}

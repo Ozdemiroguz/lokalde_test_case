@@ -1,0 +1,1011 @@
+[
+  {
+    "id": "p01",
+    "name": "Dr. Ada Lovelace",
+    "kind": "doctor",
+    "category": "cardiology",
+    "country": "Türkiye",
+    "city": "İstanbul",
+    "photoUrl": "https://images.unsplash.com/photo-1559839734-2b71ea197ec2?auto=format&fit=crop&w=320&h=320&q=80",
+    "email": "ada.lovelace@medifinder.example",
+    "website": "https://medifinder.example/p01",
+    "address": "1 Health St, İstanbul",
+    "experienceYears": 13,
+    "detailSummary": "An experienced cardiology provider based in İstanbul, focused on clear diagnosis, practical treatment plans and patient follow-up.",
+    "languages": [
+      "Turkish",
+      "English"
+    ],
+    "acceptedInsurances": [
+      "Private insurance",
+      "Self-pay"
+    ],
+    "workingHours": [
+      "Mon-Fri 09:00-17:00",
+      "Saturday by appointment"
+    ],
+    "services": [
+      "Preventive heart check-up",
+      "ECG review",
+      "Arrhythmia follow-up"
+    ]
+  },
+  {
+    "id": "p02",
+    "name": "Dr. Liam Carter",
+    "kind": "doctor",
+    "category": "dermatology",
+    "country": "Türkiye",
+    "city": "Ankara",
+    "rating": 4.8,
+    "photoUrl": "https://images.unsplash.com/photo-1582750433449-648ed127bb54?auto=format&fit=crop&w=320&h=320&q=80",
+    "experienceYears": 20,
+    "organizationId": "p04",
+    "detailSummary": "An experienced dermatology provider based in Ankara, focused on clear diagnosis, practical treatment plans and patient follow-up.",
+    "languages": [
+      "Turkish",
+      "English"
+    ],
+    "acceptedInsurances": [
+      "Private insurance",
+      "Self-pay"
+    ],
+    "workingHours": [
+      "Mon-Fri 09:00-17:00",
+      "Saturday by appointment"
+    ],
+    "services": [
+      "Skin examination",
+      "Acne treatment",
+      "Mole screening"
+    ]
+  },
+  {
+    "id": "p03",
+    "name": "Dr. Mara Holt",
+    "kind": "doctor",
+    "category": "dentistry",
+    "country": "Türkiye",
+    "city": "İzmir",
+    "rating": 4.6,
+    "photoUrl": "https://images.unsplash.com/photo-1606811971618-4486d14f3f99?auto=format&fit=crop&w=320&h=320&q=80",
+    "email": "mara.holt@medifinder.example",
+    "address": "7 Health St, İzmir",
+    "experienceYears": 27,
+    "organizationId": "p08",
+    "detailSummary": "An experienced dentistry provider based in İzmir, focused on clear diagnosis, practical treatment plans and patient follow-up.",
+    "languages": [
+      "Turkish",
+      "English"
+    ],
+    "acceptedInsurances": [
+      "Private insurance",
+      "Self-pay"
+    ],
+    "workingHours": [
+      "Mon-Fri 09:00-17:00",
+      "Saturday by appointment"
+    ],
+    "services": [
+      "Dental examination",
+      "Restorative treatment",
+      "Cosmetic dentistry"
+    ]
+  },
+  {
+    "id": "p04",
+    "name": "Bursa Health Institute",
+    "kind": "organization",
+    "type": "clinic",
+    "country": "Türkiye",
+    "city": "Bursa",
+    "rating": 4.4,
+    "website": "https://medifinder.example/p04",
+    "address": "10 Health St, Bursa",
+    "departments": [
+      "orthopedics",
+      "pediatrics",
+      "ophthalmology",
+      "generalPractice",
+      "cardiology"
+    ],
+    "doctorIds": [
+      "p02",
+      "p11",
+      "p23"
+    ],
+    "photoUrl": "https://images.unsplash.com/photo-1586773860418-d37222d8fce3?auto=format&fit=crop&w=640&h=360&q=80",
+    "detailSummary": "A multi-disciplinary healthcare facility in Bursa with coordinated outpatient care, diagnostics and follow-up services.",
+    "languages": [
+      "Turkish",
+      "English"
+    ],
+    "acceptedInsurances": [
+      "Private insurance",
+      "International plans",
+      "Self-pay"
+    ],
+    "workingHours": [
+      "Mon-Fri 08:00-20:00",
+      "Saturday 09:00-17:00",
+      "Emergency desk 24/7"
+    ]
+  },
+  {
+    "id": "p05",
+    "name": "Dr. Elif Becker",
+    "kind": "doctor",
+    "category": "orthopedics",
+    "country": "Türkiye",
+    "city": "Antalya",
+    "rating": 4.2,
+    "photoUrl": "https://invalid.medifinder.example/broken.jpg",
+    "email": "elif.becker@medifinder.example",
+    "website": "https://medifinder.example/p05",
+    "experienceYears": 16,
+    "organizationId": "p12",
+    "detailSummary": "An experienced orthopedics provider based in Antalya, focused on clear diagnosis, practical treatment plans and patient follow-up.",
+    "languages": [
+      "Turkish",
+      "English"
+    ],
+    "acceptedInsurances": [
+      "Private insurance",
+      "Self-pay"
+    ],
+    "workingHours": [
+      "Mon-Fri 09:00-17:00",
+      "Saturday by appointment"
+    ],
+    "services": [
+      "Sports injury care",
+      "Joint pain evaluation",
+      "Post-operative follow-up"
+    ]
+  },
+  {
+    "id": "p06",
+    "name": "Dr. Omar Rossi",
+    "kind": "doctor",
+    "category": "pediatrics",
+    "country": "Germany",
+    "city": "Berlin",
+    "rating": 4.0,
+    "photoUrl": "https://images.unsplash.com/photo-1622253692010-333f2da6031d?auto=format&fit=crop&w=320&h=320&q=80",
+    "address": "16 Health St, Berlin",
+    "experienceYears": 23,
+    "organizationId": "p16",
+    "detailSummary": "An experienced pediatrics provider based in Berlin, focused on clear diagnosis, practical treatment plans and patient follow-up.",
+    "languages": [
+      "German",
+      "English"
+    ],
+    "acceptedInsurances": [
+      "Private insurance",
+      "Self-pay"
+    ],
+    "workingHours": [
+      "Mon-Fri 09:00-17:00",
+      "Saturday by appointment"
+    ],
+    "services": [
+      "Child wellness visits",
+      "Growth tracking",
+      "Vaccination counseling"
+    ]
+  },
+  {
+    "id": "p07",
+    "name": "Dr. Sofia Petrov",
+    "kind": "doctor",
+    "category": "ophthalmology",
+    "country": "Germany",
+    "city": "Munich",
+    "rating": 3.8,
+    "photoUrl": "https://images.unsplash.com/photo-1612349317150-e413f6a5b16d?auto=format&fit=crop&w=320&h=320&q=80",
+    "email": "sofia.petrov@medifinder.example",
+    "address": "19 Health St, Munich",
+    "experienceYears": 30,
+    "organizationId": "p20",
+    "detailSummary": "An experienced ophthalmology provider based in Munich, focused on clear diagnosis, practical treatment plans and patient follow-up.",
+    "languages": [
+      "German",
+      "English"
+    ],
+    "acceptedInsurances": [
+      "Private insurance",
+      "Self-pay"
+    ],
+    "workingHours": [
+      "Mon-Fri 09:00-17:00",
+      "Saturday by appointment"
+    ],
+    "services": [
+      "Eye examination",
+      "Vision screening",
+      "Laser surgery consultation"
+    ]
+  },
+  {
+    "id": "p08",
+    "name": "Hamburg Hospital",
+    "kind": "organization",
+    "type": "hospital",
+    "country": "Germany",
+    "city": "Hamburg",
+    "photoUrl": "https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?auto=format&fit=crop&w=640&h=360&q=80",
+    "website": "https://medifinder.example/p08",
+    "departments": [
+      "cardiology",
+      "dermatology",
+      "dentistry",
+      "neurology",
+      "orthopedics"
+    ],
+    "doctorIds": [
+      "p03",
+      "p13",
+      "p25"
+    ],
+    "detailSummary": "A multi-disciplinary healthcare facility in Hamburg with coordinated outpatient care, diagnostics and follow-up services.",
+    "languages": [
+      "German",
+      "English"
+    ],
+    "acceptedInsurances": [
+      "Private insurance",
+      "International plans",
+      "Self-pay"
+    ],
+    "workingHours": [
+      "Mon-Fri 08:00-20:00",
+      "Saturday 09:00-17:00",
+      "Emergency desk 24/7"
+    ]
+  },
+  {
+    "id": "p09",
+    "name": "Dr. Lena Tanaka",
+    "kind": "doctor",
+    "category": "cardiology",
+    "country": "United Kingdom",
+    "city": "London",
+    "rating": 4.9,
+    "email": "lena.tanaka@medifinder.example",
+    "website": "https://medifinder.example/p09",
+    "address": "25 Health St, London",
+    "experienceYears": 19,
+    "organizationId": "p24",
+    "detailSummary": "An experienced cardiology provider based in London, focused on clear diagnosis, practical treatment plans and patient follow-up.",
+    "languages": [
+      "English"
+    ],
+    "acceptedInsurances": [
+      "Private insurance",
+      "Self-pay"
+    ],
+    "workingHours": [
+      "Mon-Fri 09:00-17:00",
+      "Saturday by appointment"
+    ],
+    "services": [
+      "Preventive heart check-up",
+      "ECG review",
+      "Arrhythmia follow-up"
+    ]
+  },
+  {
+    "id": "p10",
+    "name": "Dr. Kerem Dubois",
+    "kind": "doctor",
+    "category": "dermatology",
+    "country": "United Kingdom",
+    "city": "Manchester",
+    "rating": 4.7,
+    "photoUrl": "https://invalid.medifinder.example/broken.jpg",
+    "address": "28 Health St, Manchester",
+    "experienceYears": 26,
+    "organizationId": "p28",
+    "detailSummary": "An experienced dermatology provider based in Manchester, focused on clear diagnosis, practical treatment plans and patient follow-up.",
+    "languages": [
+      "English"
+    ],
+    "acceptedInsurances": [
+      "Private insurance",
+      "Self-pay"
+    ],
+    "workingHours": [
+      "Mon-Fri 09:00-17:00",
+      "Saturday by appointment"
+    ],
+    "services": [
+      "Skin examination",
+      "Acne treatment",
+      "Mole screening"
+    ]
+  },
+  {
+    "id": "p11",
+    "name": "Dr. Yuki García",
+    "kind": "doctor",
+    "category": "dentistry",
+    "country": "United States",
+    "city": "New York",
+    "rating": 4.5,
+    "photoUrl": "https://images.unsplash.com/photo-1629909613654-28e377c37b09?auto=format&fit=crop&w=320&h=320&q=80",
+    "email": "yuki.garcía@medifinder.example",
+    "experienceYears": 8,
+    "organizationId": "p04",
+    "detailSummary": "An experienced dentistry provider based in New York, focused on clear diagnosis, practical treatment plans and patient follow-up.",
+    "languages": [
+      "English",
+      "Spanish"
+    ],
+    "acceptedInsurances": [
+      "Private insurance",
+      "Self-pay"
+    ],
+    "workingHours": [
+      "Mon-Fri 09:00-17:00",
+      "Saturday by appointment"
+    ],
+    "services": [
+      "Dental examination",
+      "Restorative treatment",
+      "Cosmetic dentistry"
+    ]
+  },
+  {
+    "id": "p12",
+    "name": "San Francisco Medical Center",
+    "kind": "organization",
+    "type": "clinic",
+    "country": "United States",
+    "city": "San Francisco",
+    "rating": 4.3,
+    "photoUrl": "https://images.unsplash.com/photo-1538108149393-fbbd81895907?auto=format&fit=crop&w=640&h=360&q=80",
+    "website": "https://medifinder.example/p12",
+    "address": "34 Health St, San Francisco",
+    "departments": [
+      "orthopedics",
+      "pediatrics",
+      "ophthalmology",
+      "generalPractice",
+      "cardiology"
+    ],
+    "doctorIds": [
+      "p05",
+      "p14",
+      "p26"
+    ],
+    "detailSummary": "A multi-disciplinary healthcare facility in San Francisco with coordinated outpatient care, diagnostics and follow-up services.",
+    "languages": [
+      "English",
+      "Spanish"
+    ],
+    "acceptedInsurances": [
+      "Private insurance",
+      "International plans",
+      "Self-pay"
+    ],
+    "workingHours": [
+      "Mon-Fri 08:00-20:00",
+      "Saturday 09:00-17:00",
+      "Emergency desk 24/7"
+    ]
+  },
+  {
+    "id": "p13",
+    "name": "Dr. Marco Patel",
+    "kind": "doctor",
+    "category": "orthopedics",
+    "country": "United States",
+    "city": "Chicago",
+    "rating": 4.1,
+    "photoUrl": "https://images.unsplash.com/photo-1537368910025-700350fe46c7?auto=format&fit=crop&w=320&h=320&q=80",
+    "email": "marco.patel@medifinder.example",
+    "website": "https://medifinder.example/p13",
+    "address": "37 Health St, Chicago",
+    "experienceYears": 22,
+    "organizationId": "p08",
+    "detailSummary": "An experienced orthopedics provider based in Chicago, focused on clear diagnosis, practical treatment plans and patient follow-up.",
+    "languages": [
+      "English",
+      "Spanish"
+    ],
+    "acceptedInsurances": [
+      "Private insurance",
+      "Self-pay"
+    ],
+    "workingHours": [
+      "Mon-Fri 09:00-17:00",
+      "Saturday by appointment"
+    ],
+    "services": [
+      "Sports injury care",
+      "Joint pain evaluation",
+      "Post-operative follow-up"
+    ]
+  },
+  {
+    "id": "p14",
+    "name": "Dr. Ayşe Demir",
+    "kind": "doctor",
+    "category": "pediatrics",
+    "country": "France",
+    "city": "Paris",
+    "rating": 3.9,
+    "experienceYears": 29,
+    "organizationId": "p12",
+    "detailSummary": "An experienced pediatrics provider based in Paris, focused on clear diagnosis, practical treatment plans and patient follow-up.",
+    "languages": [
+      "French",
+      "English"
+    ],
+    "acceptedInsurances": [
+      "Private insurance",
+      "Self-pay"
+    ],
+    "workingHours": [
+      "Mon-Fri 09:00-17:00",
+      "Saturday by appointment"
+    ],
+    "services": [
+      "Child wellness visits",
+      "Growth tracking",
+      "Vaccination counseling"
+    ]
+  },
+  {
+    "id": "p15",
+    "name": "Dr. John Nguyen",
+    "kind": "doctor",
+    "category": "ophthalmology",
+    "country": "France",
+    "city": "Lyon",
+    "photoUrl": "https://invalid.medifinder.example/broken.jpg",
+    "email": "john.nguyen@medifinder.example",
+    "address": "43 Health St, Lyon",
+    "detailSummary": "An experienced ophthalmology provider based in Lyon, focused on clear diagnosis, practical treatment plans and patient follow-up.",
+    "languages": [
+      "French",
+      "English"
+    ],
+    "acceptedInsurances": [
+      "Private insurance",
+      "Self-pay"
+    ],
+    "workingHours": [
+      "Mon-Fri 09:00-17:00",
+      "Saturday by appointment"
+    ],
+    "services": [
+      "Eye examination",
+      "Vision screening",
+      "Laser surgery consultation"
+    ]
+  },
+  {
+    "id": "p16",
+    "name": "Madrid Clinic",
+    "kind": "organization",
+    "type": "clinic",
+    "country": "Spain",
+    "city": "Madrid",
+    "rating": 3.5,
+    "photoUrl": "https://images.unsplash.com/photo-1631217868264-e5b90bb7e133?auto=format&fit=crop&w=640&h=360&q=80",
+    "website": "https://medifinder.example/p16",
+    "address": "46 Health St, Madrid",
+    "departments": [
+      "cardiology",
+      "dermatology",
+      "dentistry",
+      "neurology",
+      "orthopedics"
+    ],
+    "doctorIds": [
+      "p06",
+      "p17",
+      "p27"
+    ],
+    "detailSummary": "A multi-disciplinary healthcare facility in Madrid with coordinated outpatient care, diagnostics and follow-up services.",
+    "languages": [
+      "Spanish",
+      "English"
+    ],
+    "acceptedInsurances": [
+      "Private insurance",
+      "International plans",
+      "Self-pay"
+    ],
+    "workingHours": [
+      "Mon-Fri 08:00-20:00",
+      "Saturday 09:00-17:00",
+      "Emergency desk 24/7"
+    ]
+  },
+  {
+    "id": "p17",
+    "name": "Dr. Diego Costa",
+    "kind": "doctor",
+    "category": "cardiology",
+    "country": "Spain",
+    "city": "Barcelona",
+    "rating": 4.8,
+    "photoUrl": "https://images.unsplash.com/photo-1628348068343-c6a848d2b6dd?auto=format&fit=crop&w=320&h=320&q=80",
+    "email": "diego.costa@medifinder.example",
+    "website": "https://medifinder.example/p17",
+    "experienceYears": 25,
+    "organizationId": "p16",
+    "detailSummary": "An experienced cardiology provider based in Barcelona, focused on clear diagnosis, practical treatment plans and patient follow-up.",
+    "languages": [
+      "Spanish",
+      "English"
+    ],
+    "acceptedInsurances": [
+      "Private insurance",
+      "Self-pay"
+    ],
+    "workingHours": [
+      "Mon-Fri 09:00-17:00",
+      "Saturday by appointment"
+    ],
+    "services": [
+      "Preventive heart check-up",
+      "ECG review",
+      "Arrhythmia follow-up"
+    ]
+  },
+  {
+    "id": "p18",
+    "name": "Dr. Nora Schmidt",
+    "kind": "doctor",
+    "category": "dermatology",
+    "country": "Türkiye",
+    "city": "İstanbul",
+    "rating": 4.6,
+    "photoUrl": "https://images.unsplash.com/photo-1618498082410-b4aa22193b38?auto=format&fit=crop&w=320&h=320&q=80",
+    "address": "52 Health St, İstanbul",
+    "experienceYears": 7,
+    "organizationId": "p20",
+    "detailSummary": "An experienced dermatology provider based in İstanbul, focused on clear diagnosis, practical treatment plans and patient follow-up.",
+    "languages": [
+      "Turkish",
+      "English"
+    ],
+    "acceptedInsurances": [
+      "Private insurance",
+      "Self-pay"
+    ],
+    "workingHours": [
+      "Mon-Fri 09:00-17:00",
+      "Saturday by appointment"
+    ],
+    "services": [
+      "Skin examination",
+      "Acne treatment",
+      "Mole screening"
+    ]
+  },
+  {
+    "id": "p19",
+    "name": "Dr. Tariq Aydın",
+    "kind": "doctor",
+    "category": "dentistry",
+    "country": "Türkiye",
+    "city": "Ankara",
+    "rating": 4.4,
+    "email": "tariq.aydin@medifinder.example",
+    "address": "55 Health St, Ankara",
+    "experienceYears": 14,
+    "organizationId": "p24",
+    "detailSummary": "An experienced dentistry provider based in Ankara, focused on clear diagnosis, practical treatment plans and patient follow-up.",
+    "languages": [
+      "Turkish",
+      "English"
+    ],
+    "acceptedInsurances": [
+      "Private insurance",
+      "Self-pay"
+    ],
+    "workingHours": [
+      "Mon-Fri 09:00-17:00",
+      "Saturday by appointment"
+    ],
+    "services": [
+      "Dental examination",
+      "Restorative treatment",
+      "Cosmetic dentistry"
+    ]
+  },
+  {
+    "id": "p20",
+    "name": "İzmir Care Center",
+    "kind": "organization",
+    "type": "clinic",
+    "country": "Türkiye",
+    "city": "İzmir",
+    "rating": 4.2,
+    "photoUrl": "https://images.unsplash.com/photo-1551076805-e1869033e561?auto=format&fit=crop&w=640&h=360&q=80",
+    "website": "https://medifinder.example/p20",
+    "departments": [
+      "orthopedics",
+      "pediatrics",
+      "ophthalmology",
+      "generalPractice",
+      "cardiology"
+    ],
+    "doctorIds": [
+      "p07",
+      "p18",
+      "p29"
+    ],
+    "detailSummary": "A multi-disciplinary healthcare facility in İzmir with coordinated outpatient care, diagnostics and follow-up services.",
+    "languages": [
+      "Turkish",
+      "English"
+    ],
+    "acceptedInsurances": [
+      "Private insurance",
+      "International plans",
+      "Self-pay"
+    ],
+    "workingHours": [
+      "Mon-Fri 08:00-20:00",
+      "Saturday 09:00-17:00",
+      "Emergency desk 24/7"
+    ]
+  },
+  {
+    "id": "p21",
+    "name": "Dr. Mehmet Romano",
+    "kind": "doctor",
+    "category": "orthopedics",
+    "country": "Türkiye",
+    "city": "Bursa",
+    "rating": 4.0,
+    "photoUrl": "https://images.unsplash.com/photo-1551190822-a9333d879b1f?auto=format&fit=crop&w=320&h=320&q=80",
+    "email": "mehmet.romano@medifinder.example",
+    "website": "https://medifinder.example/p21",
+    "address": "61 Health St, Bursa",
+    "experienceYears": 28,
+    "organizationId": "p28",
+    "detailSummary": "An experienced orthopedics provider based in Bursa, focused on clear diagnosis, practical treatment plans and patient follow-up.",
+    "languages": [
+      "Turkish",
+      "English"
+    ],
+    "acceptedInsurances": [
+      "Private insurance",
+      "Self-pay"
+    ],
+    "workingHours": [
+      "Mon-Fri 09:00-17:00",
+      "Saturday by appointment"
+    ],
+    "services": [
+      "Sports injury care",
+      "Joint pain evaluation",
+      "Post-operative follow-up"
+    ]
+  },
+  {
+    "id": "p22",
+    "name": "Dr. Clara Khan",
+    "kind": "doctor",
+    "category": "pediatrics",
+    "country": "Türkiye",
+    "city": "Antalya",
+    "photoUrl": "https://images.unsplash.com/photo-1609840114035-3c981b782dfe?auto=format&fit=crop&w=320&h=320&q=80",
+    "address": "64 Health St, Antalya",
+    "experienceYears": 10,
+    "detailSummary": "An experienced pediatrics provider based in Antalya, focused on clear diagnosis, practical treatment plans and patient follow-up.",
+    "languages": [
+      "Turkish",
+      "English"
+    ],
+    "acceptedInsurances": [
+      "Private insurance",
+      "Self-pay"
+    ],
+    "workingHours": [
+      "Mon-Fri 09:00-17:00",
+      "Saturday by appointment"
+    ],
+    "services": [
+      "Child wellness visits",
+      "Growth tracking",
+      "Vaccination counseling"
+    ]
+  },
+  {
+    "id": "p23",
+    "name": "Dr. Leo Lopez",
+    "kind": "doctor",
+    "category": "ophthalmology",
+    "country": "Germany",
+    "city": "Berlin",
+    "rating": 3.6,
+    "photoUrl": "https://images.unsplash.com/photo-1622902046580-2b47f47f5471?auto=format&fit=crop&w=320&h=320&q=80",
+    "email": "leo.lopez@medifinder.example",
+    "experienceYears": 17,
+    "organizationId": "p04",
+    "detailSummary": "An experienced ophthalmology provider based in Berlin, focused on clear diagnosis, practical treatment plans and patient follow-up.",
+    "languages": [
+      "German",
+      "English"
+    ],
+    "acceptedInsurances": [
+      "Private insurance",
+      "Self-pay"
+    ],
+    "workingHours": [
+      "Mon-Fri 09:00-17:00",
+      "Saturday by appointment"
+    ],
+    "services": [
+      "Eye examination",
+      "Vision screening",
+      "Laser surgery consultation"
+    ]
+  },
+  {
+    "id": "p24",
+    "name": "Munich Health Institute",
+    "kind": "organization",
+    "type": "clinic",
+    "country": "Germany",
+    "city": "Munich",
+    "rating": 4.9,
+    "website": "https://medifinder.example/p24",
+    "address": "70 Health St, Munich",
+    "departments": [
+      "cardiology",
+      "dermatology",
+      "dentistry",
+      "neurology",
+      "orthopedics"
+    ],
+    "doctorIds": [
+      "p09",
+      "p19",
+      "p30"
+    ],
+    "photoUrl": "https://images.unsplash.com/photo-1504439468489-c8920d796a29?auto=format&fit=crop&w=640&h=360&q=80",
+    "detailSummary": "A multi-disciplinary healthcare facility in Munich with coordinated outpatient care, diagnostics and follow-up services.",
+    "languages": [
+      "German",
+      "English"
+    ],
+    "acceptedInsurances": [
+      "Private insurance",
+      "International plans",
+      "Self-pay"
+    ],
+    "workingHours": [
+      "Mon-Fri 08:00-20:00",
+      "Saturday 09:00-17:00",
+      "Emergency desk 24/7"
+    ]
+  },
+  {
+    "id": "p25",
+    "name": "Dr. Ravi Wagner",
+    "kind": "doctor",
+    "category": "cardiology",
+    "country": "Germany",
+    "city": "Hamburg",
+    "rating": 4.7,
+    "photoUrl": "https://invalid.medifinder.example/broken.jpg",
+    "email": "ravi.wagner@medifinder.example",
+    "website": "https://medifinder.example/p25",
+    "address": "73 Health St, Hamburg",
+    "experienceYears": 6,
+    "organizationId": "p08",
+    "detailSummary": "An experienced cardiology provider based in Hamburg, focused on clear diagnosis, practical treatment plans and patient follow-up.",
+    "languages": [
+      "German",
+      "English"
+    ],
+    "acceptedInsurances": [
+      "Private insurance",
+      "Self-pay"
+    ],
+    "workingHours": [
+      "Mon-Fri 09:00-17:00",
+      "Saturday by appointment"
+    ],
+    "services": [
+      "Preventive heart check-up",
+      "ECG review",
+      "Arrhythmia follow-up"
+    ]
+  },
+  {
+    "id": "p26",
+    "name": "Dr. Emma Moreau",
+    "kind": "doctor",
+    "category": "dermatology",
+    "country": "United Kingdom",
+    "city": "London",
+    "rating": 4.5,
+    "photoUrl": "https://images.unsplash.com/photo-1504439468489-c8920d796a29?auto=format&fit=crop&w=320&h=320&q=80",
+    "experienceYears": 13,
+    "organizationId": "p12",
+    "detailSummary": "An experienced dermatology provider based in London, focused on clear diagnosis, practical treatment plans and patient follow-up.",
+    "languages": [
+      "English"
+    ],
+    "acceptedInsurances": [
+      "Private insurance",
+      "Self-pay"
+    ],
+    "workingHours": [
+      "Mon-Fri 09:00-17:00",
+      "Saturday by appointment"
+    ],
+    "services": [
+      "Skin examination",
+      "Acne treatment",
+      "Mole screening"
+    ]
+  },
+  {
+    "id": "p27",
+    "name": "Dr. Carlos Silva",
+    "kind": "doctor",
+    "category": "dentistry",
+    "country": "United Kingdom",
+    "city": "Manchester",
+    "rating": 4.3,
+    "photoUrl": "https://images.unsplash.com/photo-1571772996211-2f02c9727629?auto=format&fit=crop&w=320&h=320&q=80",
+    "email": "carlos.silva@medifinder.example",
+    "address": "79 Health St, Manchester",
+    "experienceYears": 20,
+    "organizationId": "p16",
+    "detailSummary": "An experienced dentistry provider based in Manchester, focused on clear diagnosis, practical treatment plans and patient follow-up.",
+    "languages": [
+      "English"
+    ],
+    "acceptedInsurances": [
+      "Private insurance",
+      "Self-pay"
+    ],
+    "workingHours": [
+      "Mon-Fri 09:00-17:00",
+      "Saturday by appointment"
+    ],
+    "services": [
+      "Dental examination",
+      "Restorative treatment",
+      "Cosmetic dentistry"
+    ]
+  },
+  {
+    "id": "p28",
+    "name": "New York Hospital",
+    "kind": "organization",
+    "type": "hospital",
+    "country": "United States",
+    "city": "New York",
+    "rating": 4.1,
+    "photoUrl": "https://images.unsplash.com/photo-1626315869436-d6781ba69d6e?auto=format&fit=crop&w=640&h=360&q=80",
+    "website": "https://medifinder.example/p28",
+    "address": "82 Health St, New York",
+    "departments": [
+      "orthopedics",
+      "pediatrics",
+      "ophthalmology",
+      "generalPractice",
+      "cardiology"
+    ],
+    "doctorIds": [
+      "p10",
+      "p21"
+    ],
+    "detailSummary": "A multi-disciplinary healthcare facility in New York with coordinated outpatient care, diagnostics and follow-up services.",
+    "languages": [
+      "English",
+      "Spanish"
+    ],
+    "acceptedInsurances": [
+      "Private insurance",
+      "International plans",
+      "Self-pay"
+    ],
+    "workingHours": [
+      "Mon-Fri 08:00-20:00",
+      "Saturday 09:00-17:00",
+      "Emergency desk 24/7"
+    ]
+  },
+  {
+    "id": "p29",
+    "name": "Dr. Felix Öztürk",
+    "kind": "doctor",
+    "category": "orthopedics",
+    "country": "United States",
+    "city": "San Francisco",
+    "email": "felix.ozturk@medifinder.example",
+    "website": "https://medifinder.example/p29",
+    "experienceYears": 9,
+    "organizationId": "p20",
+    "detailSummary": "An experienced orthopedics provider based in San Francisco, focused on clear diagnosis, practical treatment plans and patient follow-up.",
+    "languages": [
+      "English",
+      "Spanish"
+    ],
+    "acceptedInsurances": [
+      "Private insurance",
+      "Self-pay"
+    ],
+    "workingHours": [
+      "Mon-Fri 09:00-17:00",
+      "Saturday by appointment"
+    ],
+    "services": [
+      "Sports injury care",
+      "Joint pain evaluation",
+      "Post-operative follow-up"
+    ]
+  },
+  {
+    "id": "p30",
+    "name": "Dr. Maya Walsh",
+    "kind": "doctor",
+    "category": "pediatrics",
+    "country": "United States",
+    "city": "Chicago",
+    "rating": 3.7,
+    "photoUrl": "https://invalid.medifinder.example/broken.jpg",
+    "address": "88 Health St, Chicago",
+    "experienceYears": 16,
+    "organizationId": "p24",
+    "detailSummary": "An experienced pediatrics provider based in Chicago, focused on clear diagnosis, practical treatment plans and patient follow-up.",
+    "languages": [
+      "English",
+      "Spanish"
+    ],
+    "acceptedInsurances": [
+      "Private insurance",
+      "Self-pay"
+    ],
+    "workingHours": [
+      "Mon-Fri 09:00-17:00",
+      "Saturday by appointment"
+    ],
+    "services": [
+      "Child wellness visits",
+      "Growth tracking",
+      "Vaccination counseling"
+    ]
+  },
+  {
+    "id": "p31",
+    "name": "Dr. Unknown Specialty",
+    "kind": "doctor",
+    "category": "rheumatology",
+    "country": "Türkiye",
+    "city": "İstanbul",
+    "rating": 4.2,
+    "experienceYears": 23,
+    "detailSummary": "An experienced general practice provider based in İstanbul, focused on clear diagnosis, practical treatment plans and patient follow-up.",
+    "languages": [
+      "Turkish",
+      "English"
+    ],
+    "acceptedInsurances": [
+      "Private insurance",
+      "Self-pay"
+    ],
+    "workingHours": [
+      "Mon-Fri 09:00-17:00",
+      "Saturday by appointment"
+    ],
+    "services": [
+      "Primary care visit",
+      "Preventive screening",
+      "General consultation"
+    ]
+  }
+]
